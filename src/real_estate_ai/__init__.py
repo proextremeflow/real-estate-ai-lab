@@ -1,1 +1,1 @@
-"""Real Estate AI Lab — pakiet aplikacji (etap szkieletu)."""
+"""Real Estate AI Lab: data schema, synthetic data and a transparent price baseline."""
