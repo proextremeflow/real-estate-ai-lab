@@ -1,6 +1,6 @@
 # Real Estate AI Lab
 
-Platforma wspomagania decyzji na polskim rynku nieruchomości: szacowanie wartości, porównywanie ofert, analiza lokalizacji i przygotowanie negocjacji. **Etap: koncepcja / fundament repozytorium; brak działającego modelu wyceny.**
+Platforma wspomagania decyzji na polskim rynku nieruchomości: szacowanie wartości, porównywanie ofert, analiza lokalizacji i przygotowanie negocjacji. **Etap: fundament danych i prosty model bazowy na danych syntetycznych; brak modelu wyceny dla prawdziwego rynku.**
 
 ## Wartość dla użytkownika
 - Przedział szacowanej wartości wraz z uzasadnieniem, poziomem niepewności i datą danych.
@@ -20,6 +20,9 @@ Platforma wspomagania decyzji na polskim rynku nieruchomości: szacowanie warto�
 5. Interfejs mapowy, preferencje użytkownika, koszty zakupu i raport negocjacyjny.
 6. Moduł AI z cytowaniem źródeł i kontrolą halucynacji.
 7. Dopiero później: integracje ofert, leady, pośrednictwo i analiza obowiązków prawnych.
+
+## Uruchomienie (current state)
+Schema, synthetic data, baselines and evaluation are described in [docs/BASELINE.md](docs/BASELINE.md); progress in [STATUS.md](STATUS.md).
 
 ## Katalogi
 - `docs/` — koncepcja, architektura, wymagania, źródła danych
