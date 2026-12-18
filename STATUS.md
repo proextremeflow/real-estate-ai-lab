@@ -1,19 +1,23 @@
 # Status
 
-Last verified: 2026-12-08.
+Last verified: 2026-12-18 (Linux, Python 3.13, headless Chromium).
 
 | Item | State |
 |---|---|
-| Validated listing schema and CSV import/export | Done, tested |
-| Synthetic data generator and 200-row sample | Done, tested |
-| Price per m² and similarity baselines | Done, tested on synthetic data only |
-| Temporal split with MAE and MAPE | Done, tested |
-| Real data, geocoding, UI, AI explanations | Not started |
+| Validated listing schema, synthetic data, baselines, temporal evaluation (0.1) | Done, tested |
+| Coastal platform web app: search, natural-language Polish queries, map | Done, tested (API and browser) |
+| AVM for all ten property types with calibrated 80 % intervals | Done, tested on synthetic data only |
+| Deal finder, scam signals | Done, tested on synthetic data (recall 0.93–0.97, precision 0.68–0.73) |
+| Advisor, process steps, checklists, purchase costs, sale tax | Done, tested; Claude path tested with a mocked API |
+| Portal: accounts, ads with legal checks, moderation (DSA), RODO export and deletion | Done, tested |
+| Connectors RCN, ULDK, dane.gov.pl, OSM; polite fetcher | Parsers tested on fixtures; **not run against live services** |
+| Real data, deployment, legal review of draft documents | Not started |
 
-`python -m pytest`: 32 tests pass on Python 3.11 and 3.13.
+`python -m pytest`: 75 tests pass (32 from 0.1, 43 new).
 
 ## Decisions needed
 
-1. Which data sources, under which licences?
-2. Pilot region and a single price definition (asking or transaction).
-3. Language of new documentation: existing documents are Polish, new ones are English.
+1. Legal entity data and lawyer review of the draft terms, privacy policy and DSA pages.
+2. Partner agreements for portal data (Otodom, OLX) — or stay with open data and own ads.
+3. Hosting (EU), domain, e-mail for alerts; whether to enable Claude for the advisor (API costs).
+4. Licence for the repository code.

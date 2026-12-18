@@ -1,6 +1,15 @@
 # Real Estate AI Lab
 
-Platforma wspomagania decyzji na polskim rynku nieruchomości: szacowanie wartości, porównywanie ofert, analiza lokalizacji i przygotowanie negocjacji. **Etap: fundament danych i prosty model bazowy na danych syntetycznych; brak modelu wyceny dla prawdziwego rynku.**
+Platforma nieruchomości na polskim wybrzeżu („Wybrzeże AI”): wyszukiwanie zwykłym językiem, wycena AI wszystkich typów (od garażu po działkę), wyszukiwarka okazji, doradca przy zakupie i sprzedaży, kalkulatory kosztów i podatku oraz portal ogłoszeniowy z moderacją.
+
+**Etap 0.2 (18.12.2026):** działająca aplikacja webowa na **danych syntetycznych**. Konektory do otwartych źródeł (RCN, ULDK, dane.gov.pl, OSM) są gotowe, ale nie były uruchamiane na żywych usługach. Modelu nie sprawdzono na prawdziwym rynku. Opis: [docs/PLATFORM.md](docs/PLATFORM.md), źródła i prawo: [docs/DATA_SOURCES.md](docs/DATA_SOURCES.md), [docs/LEGAL_COMPLIANCE.md](docs/LEGAL_COMPLIANCE.md), trendy: [docs/MARKET_TRENDS.md](docs/MARKET_TRENDS.md).
+
+```bash
+python -m pip install -e ".[dev]"
+python -m real_estate_ai.platform --dev     # http://127.0.0.1:8000
+```
+
+![Wyszukiwanie](docs/screens/01-szukaj.jpg)
 
 ## Wartość dla użytkownika
 - Przedział szacowanej wartości wraz z uzasadnieniem, poziomem niepewności i datą danych.
