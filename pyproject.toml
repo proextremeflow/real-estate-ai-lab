@@ -4,15 +4,19 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "real-estate-ai-lab"
-version = "0.1.0"
-description = "Szkielet platformy analizy rynku nieruchomości"
+version = "0.2.0"
+description = "Platforma nieruchomości na polskim wybrzeżu: wyszukiwanie, wycena AI, okazje, doradca i ogłoszenia"
 requires-python = ">=3.11"
 
 [project.optional-dependencies]
-dev = ["pytest>=8"]
+platform = ["fastapi>=0.115", "uvicorn>=0.30", "httpx>=0.27"]
+dev = ["pytest>=8", "fastapi>=0.115", "uvicorn>=0.30", "httpx>=0.27"]
 
 [tool.setuptools.packages.find]
 where = ["src"]
+
+[tool.setuptools.package-data]
+real_estate_ai = ["web/static/*", "web/static/legal/*", "web/static/vendor/leaflet/*"]
 
 [tool.pytest.ini_options]
 pythonpath = ["src"]
